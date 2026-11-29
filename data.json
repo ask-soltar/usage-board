@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795950438192,
+  "updatedAt": 1795957639638,
   "providers": [
     {
       "id": "chatgpt",
@@ -21,18 +21,18 @@
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1795950438192,
+      "checkedAt": 1795957639638,
       "meters": [
         {
           "id": "ge0",
           "label": "Session",
           "hours": 5,
           "used": 0,
-          "resetAt": 1795954200000
+          "resetAt": 1795972200000
         },
         {
           "id": "ge1",
-          "label": "Weekly",
+          "label": "Weekly limit",
           "hours": 168,
           "used": 0,
           "resetAt": 1796148600000
@@ -44,7 +44,7 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1795950438192,
+      "checkedAt": 1795957639638,
       "meters": [
         {
           "id": "gl5",
