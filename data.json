@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796000840094,
+  "updatedAt": 1796008037580,
   "providers": [
     {
       "id": "chatgpt",
@@ -21,18 +21,18 @@
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1796000840094,
+      "checkedAt": 1796008037580,
       "meters": [
         {
           "id": "ge0",
-          "label": "Current usage",
-          "hours": 24,
+          "label": "Session",
+          "hours": 5,
           "used": 0,
           "resetAt": 1796008200000
         },
         {
           "id": "ge1",
-          "label": "Weekly limit",
+          "label": "Weekly",
           "hours": 168,
           "used": 0,
           "resetAt": 1796148600000
@@ -44,21 +44,21 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1796000840094,
+      "checkedAt": 1796008037580,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 65,
+          "used": 67,
           "resetAt": 1796011638353
         },
         {
           "id": "glw",
           "label": "Weekly quota",
           "hours": 168,
-          "used": 99,
-          "resetAt": 1796323380000
+          "used": 13,
+          "resetAt": 1796609400000
         }
       ],
       "note": "Z.ai does not show when the 5-hour window resets, so that time is an estimate."
