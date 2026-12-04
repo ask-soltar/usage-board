@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796411237904,
+  "updatedAt": 1796418439563,
   "providers": [
     {
       "id": "chatgpt",
@@ -8,20 +8,20 @@
       "meters": [
         {
           "id": "ch0",
-          "label": "...",
+          "label": "Session",
           "hours": 5,
-          "used": 42,
-          "resetAt": 1794578820000
+          "used": 37,
+          "resetAt": 1796422920000
         }
       ],
-      "checkedAt": 1794560839774,
-      "note": "Last attempt failed (could not find the numbers on the page (what it saw is in reader\\last_chatgpt.txt)). Showing the previous reading."
+      "checkedAt": 1796418439563,
+      "note": "Read from the ChatGPT home page, which has only shown the 5-hour limit so far."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1796411237904,
+      "checkedAt": 1796418439563,
       "meters": [
         {
           "id": "ge0",
@@ -44,7 +44,7 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1796411237904,
+      "checkedAt": 1796418439563,
       "meters": [
         {
           "id": "gl5",
