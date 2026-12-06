@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796533638081,
+  "updatedAt": 1796540837990,
   "providers": [
     {
       "id": "chatgpt",
@@ -21,7 +21,7 @@
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1796533638081,
+      "checkedAt": 1796540837990,
       "meters": [
         {
           "id": "ge0",
@@ -44,7 +44,7 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1796533638081,
+      "checkedAt": 1796540837990,
       "meters": [
         {
           "id": "gl5",
