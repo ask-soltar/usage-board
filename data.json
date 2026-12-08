@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796749638320,
+  "updatedAt": 1796756838220,
   "providers": [
     {
       "id": "chatgpt",
@@ -21,7 +21,7 @@
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1796749638320,
+      "checkedAt": 1796756838220,
       "meters": [
         {
           "id": "ge0",
@@ -34,8 +34,8 @@
           "id": "ge1",
           "label": "Weekly",
           "hours": 168,
-          "used": 5,
-          "resetAt": 1796753400000
+          "used": 0,
+          "resetAt": 1797358200000
         }
       ],
       "note": "This reading was extracted by GLM because the usual reader did not match."
@@ -44,7 +44,7 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1796749638320,
+      "checkedAt": 1796756838220,
       "meters": [
         {
           "id": "gl5",
