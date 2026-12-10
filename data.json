@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796908037944,
+  "updatedAt": 1796915239235,
   "providers": [
     {
       "id": "chatgpt",
@@ -15,20 +15,20 @@
         }
       ],
       "checkedAt": 1796418439563,
-      "note": "Last attempt failed ('NoneType' object has no attribute 'group'). Showing the previous reading."
+      "note": "Last attempt failed (could not find the numbers on the page (what it saw is in reader\\last_chatgpt.txt)). Showing the previous reading."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1796908037944,
+      "checkedAt": 1796915239235,
       "meters": [
         {
           "id": "ge0",
           "label": "Current usage",
           "hours": 24,
           "used": 0,
-          "resetAt": 1796908200000
+          "resetAt": 1796926200000
         },
         {
           "id": "ge1",
@@ -44,13 +44,13 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1796908037944,
+      "checkedAt": 1796915239235,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 1,
+          "used": 3,
           "resetAt": 1796918838163
         },
         {
