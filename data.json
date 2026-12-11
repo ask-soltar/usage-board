@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797008840168,
+  "updatedAt": 1797016038326,
   "providers": [
     {
       "id": "chatgpt",
@@ -38,26 +38,26 @@
           "resetAt": 1797358200000
         }
       ],
-      "note": "This reading was extracted by GLM because the usual reader did not match."
+      "note": "Last attempt failed (HTTPSConnectionPool(host='api.z.ai', port=443): Read timed out. (read timeout=90)). Showing the previous reading."
     },
     {
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797008840168,
+      "checkedAt": 1797016038326,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 1,
+          "used": 5,
           "resetAt": 1797026840168
         },
         {
           "id": "glw",
           "label": "Weekly quota",
           "hours": 168,
-          "used": 3,
+          "used": 4,
           "resetAt": 1797449220000
         }
       ],
