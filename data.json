@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797188838151,
+  "updatedAt": 1797196039470,
   "providers": [
     {
       "id": "chatgpt",
@@ -10,7 +10,7 @@
           "id": "cx5",
           "label": "5-hour limit",
           "hours": 5,
-          "used": 7,
+          "used": 11,
           "resetAt": 1797203231000
         },
         {
@@ -18,22 +18,22 @@
           "label": "Weekly limit",
           "hours": 168,
           "used": 16,
-          "resetAt": 1797657889000
+          "resetAt": 1797657890000
         }
       ],
-      "checkedAt": 1797188838151,
+      "checkedAt": 1797196039470,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1797181639384,
+      "checkedAt": 1797196039470,
       "meters": [
         {
           "id": "ge0",
           "label": "Current usage",
-          "hours": 5,
+          "hours": 24,
           "used": 0,
           "resetAt": 1797196200000
         },
@@ -45,19 +45,19 @@
           "resetAt": 1797358200000
         }
       ],
-      "note": "Last attempt failed (HTTPSConnectionPool(host='api.z.ai', port=443): Read timed out. (read timeout=90)). Showing the previous reading."
+      "note": "This reading was extracted by GLM because the usual reader did not match."
     },
     {
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797188838151,
+      "checkedAt": 1797196039470,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 0,
+          "used": 1,
           "resetAt": 1797199639384
         },
         {
