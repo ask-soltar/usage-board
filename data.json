@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797232038216,
+  "updatedAt": 1797239238601,
   "providers": [
     {
       "id": "chatgpt",
@@ -10,32 +10,32 @@
           "id": "cx5",
           "label": "5-hour limit",
           "hours": 5,
-          "used": 0,
-          "resetAt": 0
+          "used": 54,
+          "resetAt": 1797251744000
         },
         {
           "id": "cxw",
           "label": "Weekly limit",
           "hours": 168,
-          "used": 32,
+          "used": 40,
           "resetAt": 1797657890000
         }
       ],
-      "checkedAt": 1797232038216,
+      "checkedAt": 1797239238601,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1797224838713,
+      "checkedAt": 1797239238601,
       "meters": [
         {
           "id": "ge0",
           "label": "Current usage",
           "hours": 24,
           "used": 0,
-          "resetAt": 1797232200000
+          "resetAt": 1797250200000
         },
         {
           "id": "ge1",
@@ -45,26 +45,26 @@
           "resetAt": 1797358200000
         }
       ],
-      "note": "Last attempt failed (HTTPSConnectionPool(host='api.z.ai', port=443): Read timed out. (read timeout=90)). Showing the previous reading."
+      "note": "This reading was extracted by GLM because the usual reader did not match."
     },
     {
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797232038216,
+      "checkedAt": 1797239238601,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 1,
+          "used": 12,
           "resetAt": 1797242838713
         },
         {
           "id": "glw",
           "label": "Weekly quota",
           "hours": 168,
-          "used": 12,
+          "used": 14,
           "resetAt": 1797449220000
         }
       ],
