@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797361638091,
+  "updatedAt": 1797368838343,
   "providers": [
     {
       "id": "chatgpt",
@@ -10,61 +10,61 @@
           "id": "cx5",
           "label": "5-hour limit",
           "hours": 5,
-          "used": 83,
-          "resetAt": 1797365271000
+          "used": 21,
+          "resetAt": 1797384467000
         },
         {
           "id": "cxw",
           "label": "Weekly limit",
           "hours": 168,
-          "used": 60,
-          "resetAt": 1797657890000
+          "used": 63,
+          "resetAt": 1797657889000
         }
       ],
-      "checkedAt": 1797361638091,
+      "checkedAt": 1797368838343,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1797354439633,
+      "checkedAt": 1797368838343,
       "meters": [
         {
           "id": "ge0",
-          "label": "Current usage",
-          "hours": 24,
+          "label": "Session",
+          "hours": 5,
           "used": 0,
-          "resetAt": 1797358200000
+          "resetAt": 1797376200000
         },
         {
           "id": "ge1",
-          "label": "Weekly limit",
+          "label": "Weekly",
           "hours": 168,
           "used": 0,
-          "resetAt": 1797358200000
+          "resetAt": 1797963000000
         }
       ],
-      "note": "Last attempt failed (429 Client Error: Too Many Requests for url: https://api.z.ai/api/coding/paas/v4/chat/completions). Showing the previous reading."
+      "note": "This reading was extracted by GLM because the usual reader did not match."
     },
     {
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797361638091,
+      "checkedAt": 1797368838343,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 100,
+          "used": 4,
           "resetAt": 1797372439633
         },
         {
           "id": "glw",
           "label": "Weekly quota",
           "hours": 168,
-          "used": 62,
+          "used": 63,
           "resetAt": 1797449220000
         }
       ],
