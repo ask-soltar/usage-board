@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797448040818,
+  "updatedAt": 1797455238491,
   "providers": [
     {
       "id": "chatgpt",
@@ -10,32 +10,32 @@
           "id": "cx5",
           "label": "5-hour limit",
           "hours": 5,
-          "used": 19,
+          "used": 29,
           "resetAt": 1797455343000
         },
         {
           "id": "cxw",
           "label": "Weekly limit",
           "hours": 168,
-          "used": 82,
+          "used": 84,
           "resetAt": 1797657889000
         }
       ],
-      "checkedAt": 1797448040818,
+      "checkedAt": 1797455238491,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1797448040818,
+      "checkedAt": 1797455238491,
       "meters": [
         {
           "id": "ge0",
           "label": "Session",
           "hours": 5,
           "used": 0,
-          "resetAt": 1797448200000
+          "resetAt": 1797466200000
         },
         {
           "id": "ge1",
@@ -51,7 +51,7 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797448040818,
+      "checkedAt": 1797455238491,
       "meters": [
         {
           "id": "gl5",
@@ -64,8 +64,8 @@
           "id": "glw",
           "label": "Weekly quota",
           "hours": 168,
-          "used": 84,
-          "resetAt": 1797449220000
+          "used": 1,
+          "resetAt": 1798054020000
         }
       ],
       "note": "Z.ai does not show when the 5-hour window resets, so that time is an estimate."
