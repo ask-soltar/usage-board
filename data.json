@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797484039516,
+  "updatedAt": 1797491238470,
   "providers": [
     {
       "id": "chatgpt",
@@ -21,21 +21,21 @@
           "resetAt": 1797657889000
         }
       ],
-      "checkedAt": 1797484039516,
+      "checkedAt": 1797491238470,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "plan": "Plus plan",
-      "checkedAt": 1797484039516,
+      "checkedAt": 1797491238470,
       "meters": [
         {
           "id": "ge0",
           "label": "Current usage",
-          "hours": 24,
+          "hours": 5,
           "used": 0,
-          "resetAt": 1797484200000
+          "resetAt": 1797502200000
         },
         {
           "id": "ge1",
@@ -51,7 +51,7 @@
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797484039516,
+      "checkedAt": 1797491238470,
       "meters": [
         {
           "id": "gl5",
