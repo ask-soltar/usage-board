@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797880037743,
+  "updatedAt": 1797887237983,
   "providers": [
     {
       "id": "chatgpt",
@@ -10,18 +10,18 @@
           "id": "cx5",
           "label": "5-hour limit",
           "hours": 5,
-          "used": 6,
+          "used": 12,
           "resetAt": 1797891948000
         },
         {
           "id": "cxw",
           "label": "Weekly limit",
           "hours": 168,
-          "used": 1,
+          "used": 2,
           "resetAt": 1798331117000
         }
       ],
-      "checkedAt": 1797880037743,
+      "checkedAt": 1797887237983,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
@@ -45,26 +45,26 @@
           "resetAt": 1797963000000
         }
       ],
-      "note": "Last attempt failed (429 Client Error: Too Many Requests for url: https://api.z.ai/api/coding/paas/v4/chat/completions). Showing the previous reading."
+      "note": "Last attempt failed (HTTPSConnectionPool(host='api.z.ai', port=443): Read timed out. (read timeout=90)). Showing the previous reading."
     },
     {
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1797880037743,
+      "checkedAt": 1797887237983,
       "meters": [
         {
           "id": "gl5",
           "label": "5-hour quota",
           "hours": 5,
-          "used": 100,
+          "used": 72,
           "resetAt": 1797890839426
         },
         {
           "id": "glw",
           "label": "Weekly quota",
           "hours": 168,
-          "used": 23,
+          "used": 37,
           "resetAt": 1798054020000
         }
       ],
