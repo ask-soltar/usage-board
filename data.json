@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798412838771,
+  "updatedAt": 1798420038816,
   "providers": [
     {
       "id": "chatgpt",
@@ -21,7 +21,7 @@
           "resetAt": 0
         }
       ],
-      "checkedAt": 1798412838771,
+      "checkedAt": 1798420038816,
       "note": "Read from Codex's own logs on this PC. Codex use on other devices or in the cloud shows up only after Codex runs here again."
     },
     {
@@ -45,13 +45,13 @@
           "resetAt": 1798567800000
         }
       ],
-      "note": "This reading was extracted by GLM because the usual reader did not match."
+      "note": "Last attempt failed (HTTPSConnectionPool(host='api.z.ai', port=443): Read timed out. (read timeout=90)). Showing the previous reading."
     },
     {
       "id": "glm",
       "name": "GLM",
       "plan": "Coding Lite plan",
-      "checkedAt": 1798412838771,
+      "checkedAt": 1798420038816,
       "meters": [
         {
           "id": "gl5",
